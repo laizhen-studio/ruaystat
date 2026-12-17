@@ -1,8 +1,22 @@
 {
  "source": "https://www.glo.or.th",
- "updated": "2026-12-02T06:23:43.381Z",
- "count": 260,
+ "updated": "2026-12-17T15:30:37.949Z",
+ "count": 261,
  "draws": [
+  {
+   "date": "2026-12-17",
+   "first": "605203",
+   "front3": [
+    "062",
+    "766"
+   ],
+   "back3": [
+    "703",
+    "747"
+   ],
+   "last2": "01",
+   "pdf": "https://api.glo.or.th/utility/file/download/36ed02b9-fe3c-4408-bf4e-bc068843a9f0"
+  },
   {
    "date": "2026-12-01",
    "first": "272375",
